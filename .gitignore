@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.onnx
+.streamlit/
+data/**/*
+!data/demo/**
